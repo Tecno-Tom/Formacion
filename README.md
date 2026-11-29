@@ -16,7 +16,7 @@ Los archivos están organizados por temas y nivel de complejidad:
 1. Asegúrate de tener **Python 3** instalado en tu equipo.
 2. Descarga o clona este repositorio:
    ```bash
-   git clone [https://github.com/Tecno-Tom/Formacion.git](https://github.com/Tecno-Tom/Formacion.git)
+   https://github.com/Tecno-Tom/Formacion.git
 
 3. Ejecuta cualquiera de las prácticas desde la terminal con:
     python nombre_programa.py
